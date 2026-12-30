@@ -34,6 +34,8 @@ minimumReleaseAgeExclude:
   - marked
   - vitest
   - tslib
+  - '@rolldown/*'
+  - rolldown
 
 # 明示設定時は strict がデフォルト true。false なら未成熟版へフォールバック可
 minimumReleaseAgeStrict: false
