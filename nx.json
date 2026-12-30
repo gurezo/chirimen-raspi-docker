@@ -1,6 +1,6 @@
 {
   "installation": {
-    "version": "24.0.3"
+    "version": "24.2.1"
   },
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
   "plugins": [
@@ -33,7 +33,9 @@
     },
     {
       "plugin": "@nx/vite/plugin",
-      "include": ["apps/catalog/**"],
+      "include": [
+        "apps/catalog/**"
+      ],
       "options": {
         "buildTargetName": "build",
         "serveTargetName": "serve",
@@ -58,6 +60,10 @@
             "files",
             "include"
           ]
+        },
+        {
+          "dependentTasksOutputFiles": "**/*",
+          "transitive": true
         }
       ]
     }
